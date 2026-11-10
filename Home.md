@@ -1,1 +1,1 @@
-Welcome to the jassu wiki!
+Welcome to the kirvespeli wiki!
